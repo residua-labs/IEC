@@ -23,3 +23,7 @@ Residua 自己的治理方式，即规则的改变要经过逻辑和非提案方
 ## 技术内容
 
 收录的模块、核心定理、不宣称的内容、信任基、与 MST-NF 和 RCC 的关系以及构建方法，见[英文 README](README.md) 的 *Contents* 之后各节。
+
+## 许可
+
+仓库采用 Apache-2.0（LICENSE），第三方声明见 NOTICES.md。
